@@ -82,8 +82,8 @@ export default function Hero() {
           >
             INITIATING · PORTFOLIO ·
           </div>
-          <h1
-            className="text-6xl md:text-8xl lg:text-9xl font-black tracking-tight leading-none mb-2"
+          <div
+            className="text-2xl md:text-4xl lg:text-5xl font-black tracking-[0.24em] leading-tight mb-2"
             style={{ fontFamily: 'Orbitron, monospace' }}
           >
             <span
@@ -95,14 +95,14 @@ export default function Hero() {
                 filter: 'drop-shadow(0 0 30px rgba(0,255,255,0.3))',
               }}
             >
-              SHAIK
+              SHAIK MOHAMMAD
             </span>
-          </h1>
+          </div>
           <h1
-            className="text-5xl md:text-7xl lg:text-8xl font-black tracking-tight leading-none"
+            className="text-7xl md:text-9xl lg:text-[10rem] font-black tracking-tight leading-none"
             style={{ fontFamily: 'Orbitron, monospace' }}
           >
-            <span className="holo-text">MOHAMMAD SOHEL</span>
+            <span className="holo-text">SOHEL</span>
           </h1>
         </motion.div>
 

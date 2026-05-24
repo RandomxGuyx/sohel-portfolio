@@ -56,10 +56,10 @@ export default function Navbar({ activeSection }) {
               <div className="w-2 h-2 rounded-full" style={{ background: '#00ffff', boxShadow: '0 0 8px #00ffff' }} />
             </div>
             <span
-              className="font-black tracking-[0.2em] text-sm"
+              className="font-black tracking-[0.18em] text-sm"
               style={{ fontFamily: 'Orbitron, monospace', color: '#00ffff' }}
             >
-              SMS
+              SOHEL
             </span>
           </button>
 
