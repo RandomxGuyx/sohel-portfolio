@@ -66,7 +66,7 @@ export default function Contact() {
   return (
     <div className="section-container">
       <div className="max-w-5xl mx-auto w-full">
-        <SectionTitle number="05" title="CONTACT" subtitle="OPEN CHANNEL" />
+        <SectionTitle number="05" title="CONTACT" subtitle="GET IN TOUCH" />
 
         <div className="grid md:grid-cols-2 gap-10">
           {/* Left */}
@@ -83,13 +83,13 @@ export default function Contact() {
                 className="text-xs font-mono tracking-[0.3em] mb-3"
                 style={{ fontFamily: 'Share Tech Mono, monospace', color: 'rgba(0,255,255,0.5)' }}
               >
-                // TRANSMISSION.OPEN
+                CONTACT
               </div>
               <h3
                 className="text-2xl font-black mb-3"
                 style={{ fontFamily: 'Orbitron, monospace', color: 'white' }}
               >
-                LET'S BUILD <span className="neon-text-cyan">SOMETHING</span>
+                LET'S WORK <span className="neon-text-cyan">TOGETHER</span>
               </h3>
               <p
                 className="text-sm leading-relaxed"
@@ -164,7 +164,7 @@ export default function Contact() {
                 className="text-xs font-mono tracking-[0.3em] mb-5"
                 style={{ fontFamily: 'Share Tech Mono, monospace', color: 'rgba(0,255,255,0.5)' }}
               >
-                // MESSAGE.COMPOSE
+                SEND A MESSAGE
               </div>
 
               <form onSubmit={handleSubmit} className="space-y-4">
@@ -229,10 +229,10 @@ export default function Contact() {
                   style={{ fontFamily: 'Orbitron, monospace' }}
                 >
                   {sent ? (
-                    '✓ TRANSMISSION SENT'
+                    'MESSAGE READY'
                   ) : (
                     <>
-                      <FiSend className="text-sm" /> SEND TRANSMISSION
+                      <FiSend className="text-sm" /> SEND MESSAGE
                     </>
                   )}
                 </button>
@@ -256,7 +256,7 @@ export default function Contact() {
             className="text-xs tracking-[0.5em]"
             style={{ fontFamily: 'Share Tech Mono, monospace', color: 'rgba(255,255,255,0.2)' }}
           >
-            © 2025 SHAIK MOHAMMAD SOHEL · DESIGNED IN DEEP SPACE · BANGALORE, INDIA
+            © 2025 SHAIK MOHAMMAD SOHEL · BANGALORE, INDIA
           </div>
         </motion.div>
       </div>

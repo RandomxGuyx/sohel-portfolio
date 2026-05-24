@@ -13,7 +13,7 @@ export default function About() {
   return (
     <div className="section-container">
       <div className="max-w-6xl mx-auto w-full">
-        <SectionTitle number="01" title="ABOUT ME" subtitle="SYSTEM PROFILE" />
+        <SectionTitle number="01" title="ABOUT ME" subtitle="PROFILE SUMMARY" />
 
         <div className="grid md:grid-cols-2 gap-8 items-center">
           {/* Left - Avatar / visual */}
@@ -90,15 +90,14 @@ export default function About() {
                 className="text-xs font-mono tracking-[0.3em] mb-3"
                 style={{ fontFamily: 'Share Tech Mono, monospace', color: 'rgba(0,255,255,0.5)' }}
               >
-                // PROFILE.INIT
+                PROFILE
               </div>
               <p
                 className="text-base md:text-lg leading-relaxed"
                 style={{ color: 'rgba(255,255,255,0.75)', fontFamily: 'Rajdhani, sans-serif', fontWeight: 400 }}
               >
-                Electronics and Communication Engineering graduate passionate about
-                futuristic software systems, immersive interfaces, Java backend engineering,
-                cloud technologies, and intelligent full-stack applications.
+                Electronics and Communication Engineering graduate with experience in
+                Java, Spring Boot, React, databases, cloud basics, and full-stack web development.
               </p>
               <p
                 className="text-base mt-4 leading-relaxed"

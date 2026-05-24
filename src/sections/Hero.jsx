@@ -5,9 +5,9 @@ import { HiChevronDown } from 'react-icons/hi'
 
 const ROLES = [
   'Full Stack Developer',
-  'Java Backend Engineer',
-  'Electronics & Communication Engineer',
-  'Cloud Solutions Builder',
+  'Java Developer',
+  'React Developer',
+  'Software Engineer',
 ]
 
 export default function Hero() {
@@ -66,7 +66,7 @@ export default function Hero() {
             className="text-xs tracking-[0.3em] text-green-400"
             style={{ fontFamily: 'Share Tech Mono, monospace' }}
           >
-            SYSTEM ONLINE · BANGALORE, INDIA
+            AVAILABLE FOR OPPORTUNITIES · BANGALORE, INDIA
           </span>
         </motion.div>
 
@@ -80,7 +80,7 @@ export default function Hero() {
             className="text-sm font-mono tracking-[0.6em] text-cyan-400 mb-3 uppercase"
             style={{ fontFamily: 'Share Tech Mono, monospace', opacity: 0.7 }}
           >
-            INITIATING · PORTFOLIO ·
+            PORTFOLIO
           </div>
           <div
             className="text-2xl md:text-4xl lg:text-5xl font-black tracking-[0.24em] leading-tight mb-2"
@@ -132,8 +132,8 @@ export default function Hero() {
           animate={{ opacity: 1, y: 0 }}
           transition={{ delay: 1.0 }}
         >
-          ECE graduate building futuristic software systems, immersive interfaces,
-          Java backends, and intelligent full-stack applications.
+          Electronics and Communication Engineering graduate focused on Java,
+          React, Spring Boot, databases, and full-stack web development.
         </motion.p>
 
         {/* CTA Buttons */}

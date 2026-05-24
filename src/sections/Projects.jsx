@@ -231,7 +231,7 @@ export default function Projects() {
   return (
     <div className="section-container">
       <div className="max-w-6xl mx-auto w-full">
-        <SectionTitle number="03" title="PROJECTS" subtitle="DEPLOYED SYSTEMS" />
+        <SectionTitle number="03" title="PROJECTS" subtitle="FEATURED WORK" />
 
         <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
           {PROJECTS.map((p, i) => (

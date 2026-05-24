@@ -3,9 +3,9 @@ import { useEffect, useState } from 'react'
 
 export default function LoadingScreen() {
   const [progress, setProgress] = useState(0)
-  const [phase, setPhase] = useState('INITIALIZING')
+  const [phase, setPhase] = useState('LOADING')
 
-  const phases = ['INITIALIZING', 'LOADING ASSETS', 'BUILDING SCENE', 'ONLINE']
+  const phases = ['LOADING', 'PREPARING CONTENT', 'ALMOST READY', 'READY']
 
   useEffect(() => {
     const interval = setInterval(() => {
@@ -70,7 +70,7 @@ export default function LoadingScreen() {
         className="font-mono text-xs tracking-[0.4em] mb-10"
         style={{ fontFamily: 'Share Tech Mono, monospace', color: 'rgba(0,255,255,0.5)' }}
       >
-        PORTFOLIO SYSTEM v2.0
+        PORTFOLIO
       </div>
 
       {/* Progress bar */}
