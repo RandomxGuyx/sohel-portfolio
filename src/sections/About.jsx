@@ -61,7 +61,7 @@ export default function About() {
                     backgroundClip: 'text',
                   }}
                 >
-                  SMS
+                  SOHEL
                 </div>
                 {/* HUD corners */}
                 <div className="hud-corner hud-corner-tl" />
