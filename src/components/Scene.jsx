@@ -5,7 +5,7 @@ import * as THREE from 'three'
 
 function GalaxyParticles() {
   const ref = useRef()
-  const count = 3000
+  const count = 1800
 
   const { positions, colors } = useMemo(() => {
     const positions = new Float32Array(count * 3)
@@ -24,9 +24,9 @@ function GalaxyParticles() {
       positions[i * 3 + 2] = Math.sin(armAngle + spiralFactor) * radius * 0.8
 
       const t = Math.random()
-      if (t < 0.33) color.set('#00ffff')
-      else if (t < 0.66) color.set('#a855f7')
-      else color.set('#ec4899')
+      if (t < 0.56) color.set('#f8fafc')
+      else if (t < 0.86) color.set('#94a3b8')
+      else color.set('#38bdf8')
       colors[i * 3] = color.r
       colors[i * 3 + 1] = color.g
       colors[i * 3 + 2] = color.b
@@ -36,7 +36,7 @@ function GalaxyParticles() {
 
   useFrame(() => {
     if (ref.current) {
-      ref.current.rotation.y += 0.0015
+      ref.current.rotation.y += 0.0009
       const scroll = window.scrollY / Math.max(document.body.scrollHeight - window.innerHeight, 1)
       ref.current.position.y = scroll * -3
     }
@@ -48,7 +48,7 @@ function GalaxyParticles() {
         <bufferAttribute attach="attributes-position" args={[positions, 3]} />
         <bufferAttribute attach="attributes-color" args={[colors, 3]} />
       </bufferGeometry>
-      <pointsMaterial size={0.03} vertexColors transparent opacity={0.9} sizeAttenuation />
+      <pointsMaterial size={0.022} vertexColors transparent opacity={0.5} sizeAttenuation />
     </points>
   )
 }
@@ -64,11 +64,11 @@ function CylinderRings() {
   })
 
   const rings = [
-    { y: -3, radius: 2.2, color: '#00ffff', opacity: 0.2 },
-    { y: -1.5, radius: 2.0, color: '#a855f7', opacity: 0.25 },
-    { y: 0, radius: 2.2, color: '#00ffff', opacity: 0.3 },
-    { y: 1.5, radius: 2.0, color: '#ec4899', opacity: 0.2 },
-    { y: 3, radius: 2.2, color: '#a855f7', opacity: 0.25 },
+    { y: -3, radius: 2.2, color: '#e2e8f0', opacity: 0.08 },
+    { y: -1.5, radius: 2.0, color: '#38bdf8', opacity: 0.08 },
+    { y: 0, radius: 2.2, color: '#f8fafc', opacity: 0.1 },
+    { y: 1.5, radius: 2.0, color: '#64748b', opacity: 0.07 },
+    { y: 3, radius: 2.2, color: '#e2e8f0', opacity: 0.08 },
   ]
 
   return (
@@ -106,7 +106,7 @@ function NebulaClouds() {
       <bufferGeometry>
         <bufferAttribute attach="attributes-position" args={[positions, 3]} />
       </bufferGeometry>
-      <pointsMaterial size={0.1} color="#a855f7" transparent opacity={0.25} sizeAttenuation />
+      <pointsMaterial size={0.08} color="#475569" transparent opacity={0.14} sizeAttenuation />
     </points>
   )
 }
@@ -132,7 +132,7 @@ function EnergyRing() {
       <bufferGeometry>
         <bufferAttribute attach="attributes-position" args={[positions, 3]} />
       </bufferGeometry>
-      <pointsMaterial size={0.05} color="#00ffff" transparent opacity={0.5} sizeAttenuation />
+      <pointsMaterial size={0.04} color="#e2e8f0" transparent opacity={0.22} sizeAttenuation />
     </points>
   )
 }
@@ -151,11 +151,11 @@ function CylinderGlow() {
     <group ref={ref}>
       <mesh>
         <cylinderGeometry args={[2.3, 2.3, 8, 64, 1, true]} />
-        <meshBasicMaterial color="#00ffff" transparent opacity={0.05} side={THREE.DoubleSide} />
+        <meshBasicMaterial color="#94a3b8" transparent opacity={0.025} side={THREE.DoubleSide} />
       </mesh>
       <mesh>
         <cylinderGeometry args={[1.8, 1.8, 8, 32, 1, true]} />
-        <meshBasicMaterial color="#a855f7" transparent opacity={0.03} side={THREE.DoubleSide} />
+        <meshBasicMaterial color="#0f172a" transparent opacity={0.08} side={THREE.DoubleSide} />
       </mesh>
     </group>
   )
@@ -206,16 +206,16 @@ function CameraRig() {
 function SceneContents() {
   return (
     <>
-      <color attach="background" args={['#050816']} />
-      <fog attach="fog" args={['#050816', 12, 28]} />
+      <color attach="background" args={['#020308']} />
+      <fog attach="fog" args={['#020308', 9, 24]} />
 
-      <ambientLight intensity={0.15} />
-      <pointLight position={[0, 3, 0]} color="#00ffff" intensity={3} distance={7} />
-      <pointLight position={[0, -3, 0]} color="#a855f7" intensity={2} distance={7} />
-      <pointLight position={[3, 0, 3]} color="#ec4899" intensity={1} distance={5} />
+      <ambientLight intensity={0.08} />
+      <pointLight position={[0, 3, 0]} color="#e2e8f0" intensity={1.2} distance={6} />
+      <pointLight position={[0, -3, 0]} color="#38bdf8" intensity={0.45} distance={6} />
+      <pointLight position={[3, 0, 3]} color="#64748b" intensity={0.25} distance={5} />
 
-      <Stars radius={80} depth={50} count={5000} factor={4} saturation={0.5} fade speed={1} />
-      <Sparkles count={60} scale={[4, 8, 4]} size={1.2} speed={0.3} color="#00ffff" />
+      <Stars radius={80} depth={50} count={2600} factor={2.2} saturation={0} fade speed={0.45} />
+      <Sparkles count={28} scale={[4, 8, 4]} size={0.75} speed={0.18} color="#f8fafc" opacity={0.35} />
 
       <CylinderGlow />
       <GalaxyParticles />
@@ -234,7 +234,7 @@ export default function Scene() {
       camera={{ position: [0, 0, 7], fov: 60 }}
       dpr={[1, 1.5]}
       gl={{ antialias: true, alpha: false }}
-      style={{ background: '#050816' }}
+      style={{ background: '#020308' }}
     >
       <Suspense fallback={null}>
         <SceneContents />

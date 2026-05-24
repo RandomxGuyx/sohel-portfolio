@@ -69,12 +69,13 @@ export default function App() {
           <div className="fixed inset-0 z-0">
             <SceneErrorBoundary>
               <Suspense fallback={
-                <div style={{ position: 'fixed', inset: 0, background: 'radial-gradient(ellipse at 50% 50%, #0d0520 0%, #050816 60%)' }} />
+                <div style={{ position: 'fixed', inset: 0, background: 'radial-gradient(ellipse at 50% 50%, #111827 0%, #020308 62%)' }} />
               }>
                 <Scene />
               </Suspense>
             </SceneErrorBoundary>
           </div>
+          <div className="background-dimmer" />
 
           <Navbar activeSection={activeSection} />
 
